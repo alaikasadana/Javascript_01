@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<script>
+    function display(){
+        const NodeList = document.querySelectorAll("p");
+        console.log(NodeList);
+        for(let i =0 ; i < NodeList.length ; i++){
+            NodeList[i].style.color="red";
+            NodeList[i].style.border="2px solid black";
+        }
+
+    }
+</script>
+
+</head>
+<body>
+
+    <button onclick="display()">CLICK</button>
+    
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem sed quos amet odio,
+     blanditiis neque praesentium excepturi ullam maiores eius?</p>
+
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam, harum minus. Fugiat, aliquid error reiciendis quas magnam commodi 
+    neque facere nesciunt, quaerat nostrum maxime labore. Amet aut facere quidem dolor.</p>
+
+<p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Magni fuga maxime est quam ea recusandae! Modi recusandae omnis perferendis
+     dolorem deserunt alias enim! Deleniti, natus? Nam cumque facere eligendi maiores.</p>
+
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia illo alias nisi ut quis porro obcaecati eos quo, 
+    quidem possimus recusandae accusantium harum eveniet laboriosam!</p>
+
+<p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maiores sit neque quam rerum tempore magnam maxime alias rem 
+    nostrum quo! Temporibus odio at dolores nobis iure, impedit qui commodi officiis accusamus incidunt praesentium quo voluptas.</p>
+
+</body>
+</html>

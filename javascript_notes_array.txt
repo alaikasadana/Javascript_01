@@ -1,0 +1,283 @@
+#javascript Arrays :
+an array is a special variable in which we can store more than one value!
+
+const car=["saab","volvo","BMW"]
+
+syntax = 
+const array_name = [item1,item2,......]
+
+example:
+<script>
+    let name=["alaika","shakti","ayush","adidas",90,890000,6789];
+    console.log(typeof(name));
+    console.log(name);
+</script>
+
+#also we can store different type of datatypes in js array!
+#index no starts from 0.
+
+ : console.log(name[1]); {through this we can access an single value}
+
+------------------------------------------------------------------------------------------------------------------
+
+ ->Ways of declaring array in javascript :
+ 1) <script>
+    let name=["alaika","shakti","ayush","adidas",90,890000,6789];
+    console.log(typeof(name));
+    console.log(name);
+    </script>
+
+2)  <script>
+    let name=
+    ["alaika",
+    "shakti",
+    "ayush",
+    "adidas",
+    90,
+    890000,
+    6789];
+    console.log(typeof(name));
+    console.log(name);
+    </script>
+
+3)  <script>
+    let name=[];
+    name[0]="BMW";
+    name[1]="MERCEDES";
+    name[2]="Volvo";
+    name[3]="Scorpio";
+    console.log(name);
+    </script>
+
+-------------------------------------------------------------------------------------------------------------------
+
+#Using javascript keyword new 
+The following example also creates an Array and assigns value to it:
+
+example : const car= new Array ("TOYOTA" , "BMW" );
+
+
+------------------------------------------------------------------------------------------------------------------
+
+#We can also change the value of an array by targetting their index number.
+
+LIKE THIS :
+
+<script>
+    const car=  ["TOYOTA" , "BMW" , "AUDI" , "THAR" , "MERCEDES" , "FERRARI" , "TESLA"];
+    console.log(car);
+    console.log(car[5]);
+    car[5]="BUGATTI";
+    console.log(car);
+    console.log(car[5]);
+ </script>
+
+ ------------------------------------------------------------------------------------------------------------------
+
+ OBJECT: 
+-> In object we can store values by giving them an keyname .
+
+-> In JavaScript, an object is a collection of key-value pairs. It's like a real-world thing 
+ you want to describe — like a person, car, or app screen.
+
+-> const person = {firstname:"john" , lstname:"doe" ,age:46}
+
+example :
+ <script>
+   const person = {
+   name: "Alaika Sadana",
+   age: 21,
+   city: "Bhopal",
+   Salary: 24000000 };
+
+   console.log(person.name);
+   console.log(person["Salary"]);
+</script> 
+
+-------------------------------------------------------------------------------------------------------------------
+Array element can be object:
+
+-> Js variables can be object . Arrays are special kind of object.
+-> Because of this you can have variables of different types in the same array
+-> You can have objects in an array . you can have functions in an array you can have arrays in an array.
+
+example: 
+
+<script>
+    const student=["Sumit", ["bhopal", "tt nagar", 462621], "Manju"];
+    console.log(student[1]); // sumit
+    console.log(student[1][0]); // bhopal
+    console.log(student[1][2]); // 462821
+</script>
+
+-------------------------------------------------------------------------------------------------------------------
+
+
+-> The lenght property :
+the lenght property of an array returns the lenght of an array (the number of array elements).
+
+Example:
+const fruits = ["banana" , "orange" ," apple" , "mango"];
+let len=fruits.lenght;
+The lenght property always one more than the highest array index.
+
+-> Accessing the first element of an array:
+Example:
+const fruits = ["banana" , "orange" ," apple" , "mango"];
+const len = fruits[0];
+console.log(len);
+
+-> Accessing the last element of an array:
+Example:
+const fruits = ["banana" , "orange" ," apple" , "mango"];
+const len = fruits.lenght;
+const val = fruits[len-1];
+console.log(val);
+
+-> Adding array element
+The easiest way to add a new element to an array is using the push() method
+
+Example:
+const fruits = ["banana" , "orange" ," apple" , "mango"];
+fruits.push("lichi") ; // adds a new element (lichi) to array(fruits)
+
+->New element can also be added to an array using enght property.
+
+Example:
+const fruits = ["banana" , "orange" ," apple" , "mango"];
+fruits[fruits.lenght]="lichi";
+
+#WARNING#
+!ADDING ELEMENTS WITH HIGH INDEXES CAN CREATE UNDEFINED "HOLES" IN AN ARRAY!
+
+
+-----------------------------------------------------------------------------------------------------------------
+-> How to recognize an array:
+A common question is How do i know if a variable is an array?
+The problem is that the JavaScript operator typeof return "object" ;
+
+Solution - 1 :
+to solve this problem ECMAscript5 (JavaScript 2009) defined a new method Array.isArray():
+
+Array.isArray(fruits)
+
+Solution -2 :
+The instances of operator returns if an object is crea 
+
+
+
+
+#JavaScript Array methods
+converting array into string
+The JavaScript method tostring() 
+
+
+
+--------------------------------------------------------------------------------------------------------------------
+Poping and Pushing :
+when you work with arrays it is easy to remove elements and add new element.
+
+this is what poping and Pushing does:
+
+-> poping items out of an array or pushing adds an items into an array.
+
+#JavaScript Array pop()
+the pop() removes the last value.
+
+#this method returns the value that was poped out!
+const val= car.pop();
+console.log(car);
+console.log(val);
+
+#JavaScript Array push()
+The push() mthod adds a new element to an array but at the end.
+
+Example:
+const car= ["TOYOTA" , "BMW" , "AUDI" , "THAR" , "MERCEDES" , "FERRARI" , "TESLA"];
+console.log(car);
+car.push("BUGATTI");
+console.log(car);
+
+This method of push shows the lenght of an new array!
+
+const car= ["TOYOTA" , "BMW" , "AUDI" , "THAR" , "MERCEDES" , "FERRARI" , "TESLA"];
+console.log(car);
+const val= car.push("BUGATTI");
+console.log(car);
+console.log(val);
+
+-------------------------------------------------------------------------------------------------------------------
+
+#shifting element:
+shiftingis equivalent to popping but working on the element instead of the last one.
+
+JavaScript Array shift()
+The shift() method removes the first array element and shifts all the other element to the lower index.
+  
+Example:
+    const car= ["TOYOTA" , "BMW" , "AUDI" , "THAR" , "MERCEDES" , "FERRARI" , "TESLA"];
+    console.log(car);
+    car.shift();
+    console.log(car);
+
+-> By this method of shift() we can see the value thats has removed from starts:
+
+    const car= ["TOYOTA" , "BMW" , "AUDI" , "THAR" , "MERCEDES" , "FERRARI" , "TESLA"];
+    console.log(car);
+    const val= car.shift();
+    console.log(car);
+    console.log(val);
+  
+
+# unshift array unshift()
+in this method of array unshift() adds value in the begning of an array . 
+
+Example:
+   const car= ["TOYOTA" , "BMW" , "AUDI" , "THAR" , "MERCEDES" , "FERRARI" , "TESLA"];
+    console.log(car);
+    car.unshift("BUGATTI");
+    console.log(car);
+
+-> By this method of unshift() displays the lenght of an updated array
+
+Example:
+    const car= ["TOYOTA" , "BMW" , "AUDI" , "THAR" , "MERCEDES" , "FERRARI" , "TESLA"];
+    console.log(car);
+    const val= car.unshift("BUGATTI");
+    console.log(car);
+    console.log(val);
+
+------------------------------------------------------------------------------------------------------------------
+
+#JavaScript Array delete()
+WARNING: Array element can be deleted using javascript operator delete.
+
+using delete leaves undefined holes in an array.
+Use pop() or shift() instead.
+
+Example:
+    const car= ["TOYOTA" , "BMW" , "AUDI" , "THAR" , "MERCEDES" , "FERRARI" , "TESLA"];
+    console.log(car);
+    delete car[2];
+    console.log(car);
+
+-> By this method we can see the wheather the value is deleted or not in (true / false) method.
+    
+    const car= ["TOYOTA" , "BMW" , "AUDI" , "THAR" , "MERCEDES" , "FERRARI" , "TESLA"];c
+    console.log(car);
+    const val= delete car[2];
+    console.log(car);
+    console.log(val);
+
+-------------------------------------------------------------------------------------------------------------------
+Merging two array we use (concating) concat method.
+The concat() mthod creates a new array by merging (concating) two arrays:
+
+Example:
+    const car= ["TOYOTA" , "BMW" ];
+    const car1 =[, "AUDI" , "THAR" ];
+    const car2=[, "MERCEDES" , "FERRARI" , "TESLA"]
+    const cars= car.concat(car1,car2);
+    console.log(cars);
+
+

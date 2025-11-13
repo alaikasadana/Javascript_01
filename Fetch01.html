@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script>
+    async function display() {
+      let url = "https://jsonplaceholder.typicode.com/comments";
+      const Obj = await fetch(url);
+      const Data = await Obj.json();
+      
+      let myTable = `<table border='1'>
+        <tr>
+          <th>Post ID</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Body</th>
+        </tr>`;
+      
+      Data.map((key) => {
+        myTable += `<tr>
+          <td>${key.postId}</td>
+          <td>${key.name}</td>
+          <td>${key.email}</td>
+          <td>${key.body}</td>
+        </tr>`;
+      });
+
+      myTable += "</table>";
+      document.getElementById("demo").innerHTML = myTable;
+    }
+  </script>
+</head>
+<body>
+  <button onclick="display()">Click here!</button>
+  <p id="demo"></p>
+</body>
+</html>

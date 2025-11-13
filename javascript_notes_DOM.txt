@@ -1,0 +1,67 @@
+#JavaScript HTML DOM EventListener
+The addEventListener() method
+
+#The addEventListener() method attaches an event handler to the specified element .
+The addEventListener() method attaches an event handler to an element without overwriting existing 
+
+#HTML CODE : 
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+<body>
+    <button id="bt1">CLICK HERE</button>
+
+    <script src="externaljsstart.js"></script>
+</body>
+</html>
+
+JAVASCRIPT CODE : 
+document.getElementById("bt1").addEventListener("click" , myfun);
+
+function myfun(){
+
+    alert("Welcom to Cybrom Bhopal !")
+}
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+
+#MAP 
+The map() method is used for creating a new array from an existing array one , applying a function to each one of the elements
+ of the first array .
+
+ Syntax : var new-array = art.map(function ) 
+ call back.
+
+ EXAMPLE 1 :     <script>
+                    const name = ["raju" , "sanju" , "mohan" , "sujal"];
+
+                    const ans = name.map(function(key){
+                    return "<li>" +key+ "</li>" ;
+                          })
+
+                    console.log(ans);
+                    document.write("<ol>"+ans+"</ol>")
+                 </script>
+
+
+
+
+ EXAMPLE 2 :                  
+                <button onclick="display()">Click Here !</button>
+            <script>
+                 function display(){
+                 const age = [12,40,23,34,85,45,20,34];
+                 
+                 const ans = age.map((key)=>{
+                  return key*2;
+                 })
+
+                 console.log(ans);
+                 document.write(ans);
+                 }
+           </script>

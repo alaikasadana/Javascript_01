@@ -1,0 +1,137 @@
+#Javascript Functions :
+A Javascript function is a block of code designed to perform a particular task.
+
+A Javascript function is executed when "something" invokes it (calls it).
+
+//Function to compute the product p1 and p2 
+function myfunction(p1,p2){
+    return p1*p2;
+}
+
+1)Example: (with parameter)
+
+    <script>
+        function sum(a,b){
+            let ans= a*b;
+            document.getElementById("demo").innerHTML=ans;
+        }
+    </script> //head 
+
+<h1 id="demo">welcome!</h1>
+<button onclick="sum(4,6)">click here</button> //body
+
+
+2)Example: (with parameter)
+ <script>
+        function name(fn,sn){
+            alert("welcome ${fn} ${sn}")
+        }
+    </script> //head
+
+<button onclick="name('alaika', 'sadana')"> click here</button> //body
+
+
+3)Example:(without parameter)
+        <head>
+        <script>
+        function display(){
+        alert("Welcome to my function.")
+        }
+        </script>
+        </head>
+
+        <body>
+        <button onclick="display()">click here</button>
+        </body>
+
+
+4)Example:(return type)
+   <script>
+        function display(){
+
+            function cube(a){
+                 return a*a*a;
+            }
+
+            document.getElementById("demo").innerHTML="MY CUBE : " +cube(5);
+        }
+     </script> //head
+
+     <h1 id="demo">hello!</h1>
+     <button onclick="display()">click here!</button> //body
+
+
+---------------------------------------------------------------------------------------------------------------
+#Javascript Arrow Function
+Arrow Function allow us to write shorter function syntax:
+
+let myfunction = (a,b) => a*b;
+
+Before Arrow :
+hello = function(){
+    return "hello world";
+}
+
+With Arrow Function :
+hello = () => {
+    return "hello world";
+}
+
+1)Example : (traditional way)
+          function display(){
+               
+            const name=function (){
+                return "hi my name is alaika!";
+            }
+
+            document.getElementById("demo").innerHTML=name();
+           }  //head
+
+           <h1 id="demo">hello!</h1>
+        <button onclick="display()">click here!</button> //body
+
+
+2) Example : (arrow function)
+
+            function display(){
+            const name =()=> {
+                return "my name is alaika sadana";
+            }
+
+           document.getElementById("demo").innerHTML=name();
+             } //head
+
+            <h1 id="demo">hello!</h1>
+            <button onclick="display()">click here!</button> //body 
+
+
+=>> It gets shorter! if the function has only one statement and the statement returns a value.
+You can remove the brackets and the return keyword.
+
+1) Example : (Shorter version)
+    function display(){
+            const name =() => "my name is alaika sadana";
+            document.getElementById("demo").innerHTML=name();
+       } //head
+
+       <h1 id="demo">hello!</h1>
+       <button onclick="display()">click here!</button> //body 
+
+2) Example : (Shorter version with parameter)
+    function display(){
+            const name =(fn , sn) => "my name is "+fn +" "+sn+" ";
+            document.getElementById("demo").innerHTML=name("alaika" , "sadana");
+       } //head
+
+       <h1 id="demo">hello!</h1>
+       <button onclick="display()">click here!</button> //body
+
+3) Example : (shorter version with single parameter)
+     function display(){
+            const name = fn  => "my name is "+fn +" ";
+            document.getElementById("demo").innerHTML=name("alaika");
+       } //head
+
+       <h1 id="demo">hello!</h1>
+       <button onclick="display()">click here!</button> //body 
+

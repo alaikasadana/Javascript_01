@@ -1,0 +1,150 @@
+brandan eich 
+scripting -> web 
+html + js => 
+(edge , chrome) v8 (js engine) (c++ 70%)
+
+output statements => console.log()
+document.write()
+alert()
+
+variables :
+  var , let , const 
+
+  ECM is an organization that makes update and 
+
+
+  var can be re-declared and re-assign
+  let cannot be re-declared but be re-assigned
+  const is always constant fixed  cannot be re-declared and cannot be re-assign
+
+
+three imp things in function:
+1)function declaration 
+2)function defination
+3)function calling
+
+pre defined 
+user defined 
+
+user defined types :
+1) no argument & no return
+2) argu'm & no return 
+3) arg'm & return
+4)no arg'm & return
+
+
+argument function ke liye as a input kam krte hai
+----------------------------------------------------------------
+
+  1) no argument & no return:
+  function demo(){
+    a=10;
+    b=10;
+    console.log(a+b);
+  }
+  demo();
+
+-------------------------------------------------------------
+  2) argu'm & no return 
+    function demo(a,b){
+    console.log(a+b);
+   }
+   demo(10,20);
+
+Example:
+        function radius(r){
+            console.log("area of circle : " + (3.14*r*r));
+        }
+        let r = Number(prompt("Enter radius of a circle"));
+
+       radius(r);
+
+---------------------------------------------------------------------
+3) arg'm & return
+   function demo(a,b){
+    return a+b;
+   }
+   demo(10,20);
+
+
+whenever we return any function and we call so the return values goes to function calling . (demo(10,20);) here !
+2 ways of handling this situation 
+
+1) print :     console.log(demo(10,20));
+
+2) Operation : let res = demo(10,20);
+               console.log(res);
+
+
+-------------------------------------------------------------------
+4)no arg'm & return
+
+   wap to add two numbers
+  <script>
+    function Add(){
+        
+        let a = parseInt(prompt("Enter no 1:"));
+        let b = parseInt(prompt("Enter no 2:"));
+        return a+b;
+
+    }
+    console.log(Add()) ;
+
+  </script> -->
+
+------------------------------------------------------------------------------
+named and anonymus function 
+
+arrow function is an anonymus function 
+
+arrow function syntaxes :
+()=>{return  }
+()=>()
+=>()
+=>
+
+expliclity and impicility 
+
+-----------------------------------------------------------------------------------------
+DOM : document object model
+    node (html tags)
+    textnode (all the text)
+
+
+    (html page and elements mei kuch bhi change krna ho through js then we use dom)
+
+    
+    getElementsByClassName & getElementsByTagName = gives output in nodelist in array format 
+    also if we want target an element in classname nd tagname we have to target the array indexing
+
+
+ways of applying css in js
+
+  1)  head.style.backgroundColor = "black"
+head.style.color = "white"
+head.style.padding = "20px"
+
+ 2) head.style.cssText = "color:red;background-color:black;"
+
+
+events are called actions 
+oncontextmenu = right click
+ondblclick = double click
+onmouseenter = mouse over 
+onmouseleave = when mouse leave 
+
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+map function is used to fetch the elements of an array 
+higher order function hota hai jo callback ko accept krta hai
+variablename.map(()=>{})
+
+filter function same as map but return on thee condition
+
+
+-------------------------------------------------------------------------------------------------------------------------------------------------
+
+// HTTP Methods = get , post , delete , put , patch
+// get = access , post = insert , delete = delete , put/patch = edit 
+
+

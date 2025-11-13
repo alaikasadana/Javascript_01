@@ -1,0 +1,20 @@
+{
+  "Student": [
+    {
+      "id": "71b1",
+      "name": "Alaika Sadana",
+      "contact": "8817491824",
+      "city": "bhopal",
+      "age": "20",
+      "email": "alaikasadana@gmail.com"
+    },
+    {
+      "name": "shakti man",
+      "contact": "9155656565",
+      "city": "up",
+      "age": "12",
+      "email": "shak@gmail.com",
+      "id": "cb4d"
+    }
+  ]
+}

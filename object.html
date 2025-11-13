@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <!-- <button onclick="display()">CLICK</button>
+    <script>
+
+        function display(){
+    const student = {
+    "rollno":121,
+    "name":"sachin",
+    "city":"bhopal",
+    "fees":34000   }
+      
+    console.log(student["rollno"]);
+    console.log(student.name);
+    document.write(student.fees);
+
+}
+    </script> -->
+
+
+
+         <p id="demo"></p>
+        <button onclick="display()" >CLICK</button>
+    <script>
+
+        function display(){
+    const student =[ {
+    "rollno":121,
+    "name":"sachin",
+    "city":"bhopal",
+    "fees":34000   }
+    ,
+
+     {
+    "rollno":122,
+    "name":"alaika",
+    "city":"indore",
+    "fees":43000   }
+    ,
+
+     {
+    "rollno":123,
+    "name":"vikas",
+    "city":"sehore",
+    "fees":37000   }
+    ,
+
+     {
+    "rollno":124,
+    "name":"sneha",
+    "city":"rewa",
+    "fees":32000   }
+
+ ];
+      
+  const ans = student.map((key)=>{
+    return ` <tr>
+        <td>${key.rollno}</td>
+        <td>${key.name}</td>
+        <td>${key.city}</td>
+        <td>${key.fees}</td>
+        </tr> `
+  })
+
+  document.getElementById("demo").innerHTML=
+  `<table border>
+      <tr>
+        <th> ROLLNO  </th>
+        <th> NAME </th>
+        <th> CITY </th>
+        <th> FEES </th>
+      </tr>
+    
+    ${ans}
+    </table>
+    `;
+
+}
+    </script>
+</body>
+</html>

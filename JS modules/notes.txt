@@ -1,0 +1,18 @@
+there are two ways of modules :
+1)Common js modules
+2)ES js modules  
+
+
+
+1)Common js modules : 
+main.js                 add.js => add
+ require()                module.exports
+
+2)ES js modules  :
+  import                  export 
+
+  
+  #Two ways of export and import in ES modules =>
+              default and named 
+  #To use ES module we use => type="module"
+  #You can change name while importing 

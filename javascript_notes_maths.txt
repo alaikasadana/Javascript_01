@@ -1,0 +1,114 @@
+#Javascript Math object:
+The Javascript Math object allows you to perform mathematical tasks on numbers.
+
+example -  
+        const pi= Math.PI;
+        document.write("<h1>" , pi , "</h1>");
+
+
+#Math Methods - 
+The syntax for Math any methods is : Math.method(number)
+
+Number to Integer 
+There are 4 common methods to round a number to an integer:
+
+Math.round(x) : returns x rounded to its nearest integer. (inshort decimal ko roundoff krna)
+{example:const ans= Math.round(23.5567);
+        document.write("<h1>" , ans, "</h1>");}
+
+
+Math.ceil(x)  :  returns rounded upto    (inshort decimal ko roundoff krna but upward mei roundoff krna)
+{example:   const ans= Math.ceil(23.5567);
+        document.write("<h1>" , ans, "</h1>");}
+
+
+Math.floor(x) :(inshort decimal ko roundoff krna but downward mei roundoff krna)
+{example:   const ans= Math.floor(23.5567);
+        document.write("<h1>" , ans, "</h1>");}
+
+
+Math.trunc(x) : (inshort decimal ko roundoff krna but ismei sirf decimal hata deta baki point se aage wala no same rhta h)
+{example:    const ans= Math.trunc(22.00567);
+        document.write("<h1>" , ans, "</h1>");}
+
+
+-----------------------------------------------------------------------------------------------------------------------------------
+#Math.sign()
+Math.sign(x) returns if x is negative , null or positive:
+
+example:
+Math.sign(-4)   negative (-1)
+Math.sign(0)    zero     (0)
+Math.sign(4)    positive (1)
+Math.sign()     NaN
+
+
+#Math.pow()
+Math.pow(x,y) returns the value of x to the power of y:
+
+Example:
+Math.pow(8,2);
+{const ans= Math.pow(8,2);
+document.write("<h1>" , ans, "</h1>");}
+
+
+#Math.sqrt()
+Math.sqrt(x) returns the square root of x.
+
+Example:
+Math.sqrt(64)
+{ const ans= Math.sqrt(62);
+document.write("<h1>" , ans, "</h1>");}
+
+--------------------------------------------------------------------------------------------------------------------
+
+#Math.random()
+Math.random() returns a random number between 0 (inclusive) , and 1 (exclusive):
+
+*Example:
+Math.random() -
+{const ans= Math.random();
+document.write("<h1>" , ans, "</h1>");}
+
+*Example:
+//returns a random number integer from 0 to 9;
+{const ans= Math.random()*10;
+document.write("<h1>" , ans, "</h1>");}
+
+*Example:
+//returns a random number integer from 0 to 10;
+{const ans= Math.floor(Math.random()*11);
+document.write("<h1>" , ans, "</h1>");}
+
+{const ans= Math.floor(Math.random()*10+1);
+document.write("<h1>" , ans, "</h1>");}
+
+*Example:
+//returns a random number integer from 0 to 99;
+{const ans= Math.floor(Math.random()*100);
+document.write("<h1>" , ans, "</h1>");}
+
+*Example:
+//returns a random number integer from 0 to 100;
+{const ans=Math.floor( Math.random()*101);
+document.write("<h1>" , ans, "</h1>");}
+
+{const ans= Math.floor(Math.random()*100)+1;
+document.write("<h1>" , ans, "</h1>");}
+
+
+
+#Random function:
+function getRndInteger (min , max){
+return Math.floor(Math.random() * (max - min +1) )+min; }
+
+This function basically display value from min ( included) and max (excluded).
+
+
+
+
+
+
+
+
+

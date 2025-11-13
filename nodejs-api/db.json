@@ -1,0 +1,19 @@
+{
+    "students" : [
+        {
+            "id":1,
+            "name":"sachin",
+            "roll-no" :111 ,
+            "city" : "bhopal",
+            "fees" : 70000 
+        },
+
+             {
+            "id":2,
+            "name":"karan",
+            "roll-no" :121 ,
+            "city" : "bhopal",
+            "fees" : 60000 
+        }
+    ]
+}

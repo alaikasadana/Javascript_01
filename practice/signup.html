@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up | Dress Rent</title>
+  <link rel="stylesheet" href="signup.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <div class="signup-box">
+      <h1>Create Account</h1>
+      <p class="subtitle">Join the Dress Rent community today 💃</p>
+
+      <form id="signupForm" onsubmit="getuserdata()" action="login.html">
+        <div class="input-group">
+          <input type="text" id="signupName" placeholder="Full Name" required />
+        </div>
+        <div class="input-group">
+          <input type="email" id="signupEmail" placeholder="Email Address" required />
+        </div>
+        <div class="input-group">
+          <input type="password" id="signupPassword" placeholder="Password" required />
+        </div>
+
+        <button type="submit">Sign Up</button>
+        <p class="login-text">
+          Already have an account? <a href="login.html">Login</a>
+        </p>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

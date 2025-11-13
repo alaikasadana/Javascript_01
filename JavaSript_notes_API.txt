@@ -1,0 +1,42 @@
+#JavaScript Fetch API 
+
+#Defination and Usage => The Fetch method starts the process of fetching a resource from a server .
+The Fetch() method returns a promise that resolves to a response object.
+
+SYNTAX:
+fetch(file)
+
+Parameters :
+
+file                     optional . the name of a resource to fetch 
+
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+TWO WAYS OF fetch() METHOD :
+1)<button onclick="display()">click here </button>
+    <p id="demo"></p>
+    <script>
+         function display(){
+            let filenm = "JavaSript_notes_API.txt";
+            fetch(filenm).then((S)=>S.text()).then(y=>document.getElementById("demo").innerHTML=y);
+          }
+    </script> 
+
+
+
+2)    <button onclick="display()">click here </button>
+    <p id="demo"></p>
+    <script>
+        async function display(){
+                  let filenm = "JavaSript_notes_API.txt";
+                  let obj = await fetch(filenm);
+                  let data = await obj.text();
+                  document.getElementById("demo").innerHTML=data;
+
+            
+        }
+    </script>
+
+    
+

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script>
+        function display(){
+        const city=["bhopal" , "indore " , "bhopal" , "jabalpur" , "indore" , "sehore" , "bhopal"];
+        const ans=city.filter((key)=>{
+            if(key=="bhopal")
+        {
+            return true;
+        }
+        else{
+            return false;
+        }
+        })
+        console.log(ans);
+         console.log(ans.length);
+        
+
+    }
+
+    </script>
+
+</head>
+<body>
+    <button onclick="display()">click here</button>
+</body>
+</html>

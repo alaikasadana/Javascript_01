@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- //traditional way
+    <script>
+           function display(){
+               
+            const name=function (){
+                return "hi my name is alaika!";
+            }
+
+            document.getElementById("demo").innerHTML=name();
+           }
+     </script> -->
+
+     <!-- //arrow function
+     <script>
+        function display(){
+            const name =()=> {
+                return "my name is alaika sadana";
+            }
+
+           document.getElementById("demo").innerHTML=name();
+        }
+     </script> -->
+
+     <!-- //shorter version
+     <script>
+       function display(){
+            const name =() => "my name is alaika sadana";
+            document.getElementById("demo").innerHTML=name();
+       }
+     </script> -->
+
+<!-- //shorter version with parameter
+    <script>
+       function display(){
+            const name =(fn , sn) => "my name is "+fn +" "+sn+" ";
+            document.getElementById("demo").innerHTML=name("alaika" , "sadana");
+       }
+     </script> -->
+
+  <!-- //shorter version with single parameter
+    <script>
+       function display(){
+            const name = fn  => "my name is "+fn +" ";
+            document.getElementById("demo").innerHTML=name("alaika");
+       }
+     </script>    -->
+
+</head>
+<body>
+<!-- //traditional way   
+<h1 id="demo">hello!</h1>
+<button onclick="display()">click here!</button> -->
+
+<!-- //arrow function
+<h1 id="demo">hello!</h1>
+<button onclick="display()">click here!</button> -->
+
+<!-- //shorter version
+<h1 id="demo">hello!</h1>
+<button onclick="display()">click here!</button> -->
+
+<!-- //shorter version with parameter
+<h1 id="demo">hello!</h1>
+<button onclick="display()">click here!</button> -->
+
+<!-- //shorter version with single parameter
+<h1 id="demo">hello!</h1>
+<button onclick="display()">click here!</button> -->
+
+</body>
+</html>

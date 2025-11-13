@@ -1,0 +1,157 @@
+#HTML DOM querySelector() Method :
+Definition and Usage ~ 
+The querySelector() method returns the first child element that matches a specified selectors (s) of an element .
+
+=> The querySelector() Method returns the first child element that matches a specified selectors . 
+=> To return all the matches , Use the querySelectorAll() method instead .
+
+-------------------------------------------------------------------------------------------------------------------------------------------
+
+=> JavaSript Boolean :
+A JavaSript Boolean represents one of two values (true or false).
+
+=> The Boolean() function :
+You can use the Boolean() function to find out if an expression (or a variable ) is true :
+
+Example : console.log(Boolean(10>9));       //output = true 
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------
+
+=> JavaSript type conversion 
+JavaSript variables can be converted to a new variable and another data type :
+
+#By the use of JavaSript function 
+#Automatically by JavaSript itself 
+
+#converting strings to numbers 
+The global method Number() converts a variable (or a value) into a Number.
+
+A numeric string like ("34.60") will convert it into (34.60)
+Example:let x = "34.90";
+        let y = Number(x);
+        console.log(x , typeof(x));
+        console.log(y , typeof(y));
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+#Number Methods : 
+In the chapter Number Methods you will find more methods that can be used to convert strings to numbers
+
+Method discription 
+number()       returns a number , converted from its argument.
+parseFloat()   parses a string and returns a floating point number.
+parseInt()     parses a string and returns an integer.
+
+-------------------------------------------------------------------------------------------------------------------------------------------
+
+#Converting Numbers to string :
+The global method string () can convert numbers to strings .
+
+It can be used on any type of numbers , literals , variables , or expressions:
+
+Example:   
+        let x = 34.87;
+        let y = String(x);
+        console.log(x , typeof(x));
+        console.log(y , typeof(y));
+
+-----------------------------------------------------------------------------------------------------------------------------------------
+
+#The Number method toString() does the same.
+Example: let x = 34.87;
+         let y = x.toString();
+         console.log(x , typeof(x));
+         console.log(y , typeof(y));
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+#Converting Dates to Numbers
+The global method Number() can be used to convert date to numbers
+d=new Date();
+Number(d)    //returns 1404568027739
+
+Example :    const d = new Date ();
+             console.log(d);
+             const mynum= Number(d);
+             console.log(mynum);
+
+The date method getTime() does the same.
+d = new Date();
+d.getTime()    //returns 1404568027739
+
+
+-------------------------------------------------------------------------------------------------------------------------------------------
+
+#Converting Dates to String
+The global method string() can convert dates to strings.
+
+String(Date()) //returns "Thu Jul 17 2014 15:38:19 GMT+020 (India Standard Time)
+
+Example:const d= new Date();
+        console.log(d , typeof(d));
+        const ans=d.toString();
+        console.log(ans , typeof(ans));
+
+-------------------------------------------------------------------------------------------------------------------------------------
+#Converting boolean to Numbers
+The global method Number() can also convert boolean to number.
+
+Number(true) ///return 1
+Number(false) ///return 0
+
+Example: 
+        const a = Number(true);
+        console.log(a , typeof(a));
+         const b = Number(false);
+        console.log(b , typeof(b));
+
+
+#Converting boolean to string 
+The global method String() can also convert boolean to string.
+
+Example:
+        const a = String(true);
+        console.log(a , typeof(a));
+         const b = String(false);
+        console.log(b , typeof(b));
+
+----------------------------------------------------------------------------------------------------------------------------------
+#Automatic type conversion
+When JavaSript tries to operate on a "wrong" data type it will try to convert the value to a "right" type.
+
+Example :
+        const ans = 5 + null;
+        console.log(ans , typeof(ans));       //Because null is converted to 0
+
+Example : 
+        const ans = "5" + null;
+        console.log(ans , typeof(ans));        //Because null is converted to string
+
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+#JavaSript typeof
+=>In JavaSript there are 5 different types that can contain values:
+
+string 
+number
+boolean
+object
+function
+
+=>These are the types of object :
+
+object
+array
+date
+string
+number
+boolean
+
+=>And 2 data types that cannot contain values :
+
+null
+undefined

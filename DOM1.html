@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+<script>
+        function display() {
+         const heading = document.getElementsByTagName("h1");
+         heading[0].style.backgroundColor="red";
+         heading[0].style.border="2px solid black";
+         heading[1].style.backgroundColor="blue";
+         heading[1].style.borderRadius="20px solid black";
+         }
+
+         function display1(){
+            const head3 = document.getElementsByTagName("h3");
+            for(let i = 0 ; i < head3.length ; i++) {
+                head3[i].style.color="darkblue";
+
+            }
+        }
+
+          function display2(){
+            const para = document.getElementsByTagName("p");
+            for(let i = 0; i < para.length ; i++) {
+                para[i].style.border = "5px solid black";
+                    para[i].style.borderRadius = "10px";
+                para[i].style.width = "400px" ;
+                para[i].style.padding = "20px";
+            }
+          }
+            
+         
+</script>
+
+</head>
+<body>
+
+<button onclick="display()">CLICK HERE</button>
+<button onclick="display1()">CLICK HERE</button>
+<button onclick="display2()">CLICK HERE</button>
+<h1>WELCOME</h1>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro id molestias vel, veritatis ullam quod quo architecto necessitatibus 
+    accusamus hic repellendus, facilis reiciendis amet recusandae vitae vero tenetur dolorem nostrum.</p>
+
+<h1>ABOUT US</h1>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi ipsum magni possimus quidem neque porro ratione facere consectetur quisquam! Amet ut odit quos esse neque
+     delectus cumque et aliquid possimus, odio rem, fugiat quam quas quaerat sint similique tempore pariatur.
+</p>
+
+<h3>HELP</h3>
+<p>
+    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Perspiciatis
+     aspernatur molestiae inventore veniam nisi fugiat id blanditiis quasi temporibus praesentium!
+</p>
+<h3>HEY THERE HOW CAN I HELP YOU</h3>
+
+</body>
+</html>

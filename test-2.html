@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<ol id="myList">
+  <li>alaika</li>
+  <li>raj</li>
+  <li>shakti</li>
+  <li>adidas</li>
+  <li>sanjay</li>
+  <li>vikash</li>
+  <li>muskan</li>
+  <li>sneha</li>
+  <li>ayush</li>
+  <li>yash</li>
+</ol>
+
+<script>
+  document.getElementById("myList").onclick = function () {
+    var listItems = document.getElementsByTagName("li");
+    for (var i = 0; i < listItems.length; i++) {
+      if (i % 2 === 1) { // odd index = even position (2nd, 4th,...)
+        listItems[i].style.color = "red";
+      }
+    }
+  };
+</script>
+
+
+</body>
+</html>
+
+
+
+
+    
+</body>
+</html>

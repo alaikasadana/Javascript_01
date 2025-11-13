@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- //1) way of creating fetch() -->
+    <!-- <button onclick="display()">click here </button>
+    <p id="demo"></p>
+    <script>
+         function display(){
+            let filenm = "JavaSript_notes_API.txt";
+            fetch(filenm).then((S)=>S.text()).then(y=>document.getElementById("demo").innerHTML=y);
+          }
+    </script> -->
+
+
+
+    <!-- //2) way of creating fetch() -->
+    <!-- <button onclick="display()">click here </button>
+    <p id="demo"></p>
+    <script>
+        async function display(){
+                  let filenm = "JavaSript_notes_API.txt";
+                  let obj = await fetch(filenm);
+                  let data = await obj.text();
+                  document.getElementById("demo").innerHTML=data;
+
+            
+        }
+    </script> -->
+
+
+
+
+
+</body>
+</html>
